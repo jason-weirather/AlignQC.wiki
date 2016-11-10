@@ -24,6 +24,17 @@ The full xhtml may seem ideal, but as data sizes grow, this file type may be dif
 
 # Quickstart
 
+## Requirements
+**Analyzing alignments**
+
+1. Linux
+2. python 2.7
+3. R
+
+**Viewing/accessing analysis results**
+
+1. Firefox/Chrome/IE browser *or* Linux CLI with python 2.7.
+
 ## Inputs
 
 **BAM format alignment file (required)**

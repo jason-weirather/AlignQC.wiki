@@ -3,6 +3,7 @@
 3. [Extracting data from reports](#3-extracting-data-from-reports)
 4. [Comparing reports](#4-comparing-reports)
 5. [Indexing alignment files](#5-indexing-alignment-files)
+6. [Outputs](#6-outputs)
 
 ## 1. Requirements
 **Analyzing alignments/generating reports**

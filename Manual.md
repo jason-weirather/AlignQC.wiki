@@ -144,3 +144,4 @@ There is one line per reported alignment in the index, and these are the fields:
 ## 6. Outputs
 
 In this final section we will focus on how to use the outputs for AlignQC.
+

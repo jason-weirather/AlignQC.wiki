@@ -1,3 +1,5 @@
+# Welcome to AlignQC
+Quick links:
 [Manual](https://github.com/jason-weirather/AlignQC/wiki/Manual)
 
 AlignQC is a pure-python solution designed to analyze BAM format alignment data and report useful information about the composition and quality of the data including: Mappability, Error rates, Error Patterns, Transcriptome Coverage, Full/Partial-length Detection of Isoforms, Rarefraction Curves, 5' to 3' bias.  AlignQC is free to use and modify under the Apache 2.0 license.

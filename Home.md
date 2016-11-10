@@ -35,7 +35,7 @@ The full xhtml may seem ideal, but as data sizes grow, this file type may be dif
 
 1. Firefox/Chrome/IE browser on any OS *or* Linux Command Line Interface with python 2.7.
 
-## Generating Reports
+## 1. Generating Reports
 
 ### with `alignqc analyze`
 
@@ -111,7 +111,7 @@ Rscript parameters:
 
 * `--rscript_path <my path>` The location of the Rscript executable if it is not installed.  (default: Rscript)
 
-## Extracting data from reports
+## 2. Extracting data from reports
 
 Data can simply be clicked and downloaded from full xhtml reports in a web browser however access through CLI can be more convenient and is supported.
 
@@ -135,7 +135,7 @@ Temporary folder parameters (mutually exclusive)
 * `--tempdir <my dir>` A temporary folder will be created in `<my dir>`, and then deleted upon completion.  
 * `--specific_tempdir <my dir>` The directory `<my dir>` will be created and used, and it will NOT be deleted upon completion.  Default is `--tempdir /tmp`.
 
-## Comparing reports
+## 3. Comparing reports
 
 Results from different runs can be compared.  Right now the only output being generated is a comprehensive table of mappability and error patterns statistics.
 

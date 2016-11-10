@@ -118,15 +118,17 @@ Temporary folder parameters (mutually exclusive)
 
 ## 4. Comparing reports
 
-Results from different runs can be compared.  Right now the only output being generated is a comprehensive table of mappability and error patterns statistics.
-
 ### with `alignqc compare`
 
 ## 5. Indexing alignment files
 
+`alignqc compare input_xhtml [input_xhtml ...] -o OUTPUT_DIR`
+
+Results from different runs can be compared.  Right now the only output being generated is a comprehensive table of mappability and error patterns statistics.  This can be very useful for comparing performance of multiple SMRT cells or Flowcells. 
+
 ### with `alignqc index`
 
-`alignqc index input [input ...]` 
+`alignqc index input_BAM [input_BAM ...]` 
 
 AlignQC creates a gzipped index file to help randomly access the bam alignment.  This file is stored as a `.bgi` file, and it is not necessary to create, since AlignQC analyze will create one at run time, but having it already made can speed up run time, and also may be useful for some analyses.  
 

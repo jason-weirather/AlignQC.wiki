@@ -37,7 +37,7 @@ The full xhtml may seem ideal, but as data sizes grow, this file type may be dif
 
 ## Generating Reports
 
-### with alignqc analyze
+### with `alignqc analyze`
 
 `alignqc analyze input_bam (-r REFERENCE|--no_reference) (-a ANNOTATION|--no_annotation) <-o OUTPUT>`
 
@@ -110,6 +110,36 @@ Rarefraction plot parameters:
 Rscript parameters:
 
 * `--rscript_path <my path>` The location of the Rscript executable if it is not installed.  (default: Rscript)
+
+## Extracting data from reports
+
+Data can simply be clicked and downloaded from full xhtml reports in a web browser however access through CLI can be more convenient and is supported.
+
+### with `alignqc dump`
+
+`alignqc dump input_xhtml (-l | -e EXTRACT)`
+
+### Input (required)
+
+**xhtml "full" report from alignqc analyze is required**
+
+### Option (mutually-exclusive required)
+
+* `-l` or `--list` will produce a list of available data
+* `-e <my file>` or `--extract <my file>` will extract `<my file>` to stdout or `-o` if specified.
+
+### Optional parameters
+
+Temporary folder parameters (mutually exclusive)
+
+* `--tempdir <my dir>` A temporary folder will be created in `<my dir>`, and then deleted upon completion.  
+* `--specific_tempdir <my dir>` The directory `<my dir>` will be created and used, and it will NOT be deleted upon completion.  Default is `--tempdir /tmp`.
+
+## Comparing reports
+
+Results from different runs can be compared.  Right now the only output being generated is a comprehensive table of mappability and error patterns statistics.
+
+### with `alignqc compare`
 
 
 

@@ -33,7 +33,7 @@ The full xhtml may seem ideal, but as data sizes grow, this file type may be dif
 
 **Viewing/accessing analysis reports**
 
-1. Firefox/Chrome/IE browser *or* Linux command line interface with python 2.7.
+1. Firefox/Chrome/IE browser on any OS *or* Linux command line interface with python 2.7.
 
 ## Inputs
 

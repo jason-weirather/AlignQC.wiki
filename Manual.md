@@ -125,8 +125,17 @@ Results from different runs can be compared.  Right now the only output being ge
 
 ### with `alignqc index`
 
+`alignqc index input [input ...]` 
 
+AlignQC creates a gzipped index file to help randomly access the bam alignment.  This file is stored as a `.bgi` file, and it is not necessary to create, since AlignQC analyze will create one at run time, but having it already made can speed up run time, and also may be useful for some analyses.  
 
-## Outputs
+There is one line per reported alignment in the index, and these are the fields:
 
-## 
+1. Query name - Name of read
+2. Target range - Genomic range covered by query
+3. bgzf file bock start - Byte start of block
+4. bgzf inner block start - Byte start of entry within block
+5. Aligned base count - The number of mapped bases (indels have been removed)
+6. flag - The SAM line flag modified so that only one primary alignment is listed for each Query name
+
+## 6. Outputs

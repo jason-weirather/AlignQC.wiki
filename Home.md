@@ -35,7 +35,9 @@ The full xhtml may seem ideal, but as data sizes grow, this file type may be dif
 
 1. Firefox/Chrome/IE browser on any OS *or* Linux Command Line Interface with python 2.7.
 
-## Inputs
+## Generating Reports
+
+### Input alignment (required)
 
 **BAM format alignment file (required)**
 
@@ -47,7 +49,7 @@ AlignQC has been thoroughly tested with [GMAP](http://research-pub.gene.com/gmap
 * Secondary alignments embedded in optional fields are not currently parsed (i.e. BWA-mem secondary alignments)
 * Run time and memory requirements for large BAM files (i.e. > 1M entries) are high, and are the highest priority for improving AlignQC.
 
-### Options - recommended inputs
+### Inputs recommended
 
 **Reference genome FASTA file (optional, recommended)** 
 
@@ -61,7 +63,7 @@ This GenePred (gpd) format is [described by UCSC](https://genome.ucsc.edu/FAQ/FA
 
 The eleven tab-separated values that make up each entry are: **1.** Gene name, **2.** Transcript name, **3.** Chromosome name, **4.** Strand (+/-), **5.** Transcription start position (0-index), **6.** Transcription end position (1-index), **7.** CDS start position (0-index), **8.** CDS end position (1-index), **9.** Exon count, **10.** Exon starts (comma-separated, 0-index), **11.** Exon ends (comma-separated, 1-index)
 
-### Options - outputs (at least one is required)
+### Output option (at least one is required)
 
 * `-o` or `--output` is a "*full*" xhtml output of compressed results accessible through a browser or CLI.
 * `--portable_output` is a "*portable*", or minimal, xhtml output accessible only through a browser.

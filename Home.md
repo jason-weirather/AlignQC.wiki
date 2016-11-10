@@ -75,18 +75,35 @@ Temporary folder parameters (mutually exclusive)
 
 Performance parameters
 
-* `--threads` The number of threads to run, default is the `multiprocessing.cpu_count()`.
+* `--threads <my count>` The number of threads to run, default is the `multiprocessing.cpu_count()`.
 
 Alignment plot parameters
 
-* `--min_intron_size` The minimum intron size when smoothing indels (default: 68)
-* `--min_aligned_bases` The minimum number of bases to consider an alignment as part of a multi-alignment solution (i.e. gapped or chimeric) (default: 50).
-* `--max_query_overlap` The maximum number of query bases to overlap when considering a gapped or chimeric alignment.
-* `max_target_overlap` The maximum number of target bases to overlap when considering a gapped or trans-chimeric alignment.
-* `max_query_gap` The maximum number of bases missing from the query when considering an alignment a gapped alignment (not used by default)
-* `max_target_gap` The maximum number of bases in a target sequence for an alignment to be considered as part of a gapped alignment (default: 500000)
-* `required_fractional_improvement` Require a multi-alignment solution (gapped or chimeric) to provide at least this fraction more of mapped bases to be considered a better solution than a single alignment (default: 0.2)
+* `--min_intron_size <my int>` The minimum intron size when smoothing indels (default: 68)
+* `--min_aligned_bases <my int>` The minimum number of bases to consider an alignment as part of a multi-alignment solution (i.e. gapped or chimeric) (default: 50).
+* `--max_query_overlap <my int>` The maximum number of query bases to overlap when considering a gapped or chimeric alignment.
+* `--max_target_overlap <my int>` The maximum number of target bases to overlap when considering a gapped or trans-chimeric alignment.
+* `--max_query_gap <my int>` The maximum number of bases missing from the query when considering an alignment a gapped alignment (not used by default)
+* `--max_target_gap <my int>` The maximum number of bases in a target sequence for an alignment to be considered as part of a gapped alignment (default: 500000)
+* `--required_fractional_improvement <my float>` Require a multi-alignment solution (gapped or chimeric) to provide at least this fraction more of mapped bases to be considered a better solution than a single alignment (default: 0.2)
 
+Alignment error parameters
+
+* `--alignment_error_scale <ins_min> <ins_max float> <mismatch_min float> <mismatch_max float> <del_min float> <del_max float>` Set the color scale manually for the alignment plot. (by default plots auto-scale)
+* `--alignment_error_max_length <my int>` The stopping point, or minimum number of aligned bases to calculate the error from. (default: 200000)
+
+Context error parameters
+
+* `--context_error_scale <ins_min> <ins_max float> <mismatch_min float> <mismatch_max float> <del_min float> <del_max float>` Set the color scale manually for the alignment plot. (by default plots auto-scale)
+* `--context_error_stopping_point <my int>` The stopping point, or minimum number of times to observe each individual context before stopping. (default: 1000)
+
+Rarefraction plot parameters:
+
+* `--sample_per_xval <my int>` The number of times to sample each xvalue (default: 10)
+
+Rscript parameters:
+
+* `--rscript_path <my path>` The location of the Rscript executable if it is not installed.  (default: Rscript)
 
 
 

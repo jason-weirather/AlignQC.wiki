@@ -37,7 +37,9 @@ The full xhtml may seem ideal, but as data sizes grow, this file type may be dif
 
 ## Generating Reports
 
-`alignqc analyze <input_bam> <(-r REFERENCE|--no_reference)> <(-a ANNOTATION|--no_annotation)> <-o OUTPUT>`
+### with alignqc analyze
+
+`alignqc analyze input_bam (-r REFERENCE|--no_reference) (-a ANNOTATION|--no_annotation) <-o OUTPUT>`
 
 ### Input alignment (required)
 

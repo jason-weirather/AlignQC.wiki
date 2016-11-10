@@ -22,18 +22,18 @@ And the bioinformatician can continue to make use of
 
 The full xhtml may seem ideal, but as data sizes grow, this file type may be difficult for browsers to render, and slow for standard xml parsers to extract data.
 
-# Quickstart
+# Manual
 
 ## Requirements
-**Analyzing alignments**
+**Analyzing alignments/Generating reports**
 
 1. Linux
 2. python 2.7
 3. R
 
-**Viewing/accessing analysis results**
+**Viewing/accessing analysis reports**
 
-1. Firefox/Chrome/IE browser *or* Linux CLI with python 2.7.
+1. Firefox/Chrome/IE browser *or* Linux command line interface with python 2.7.
 
 ## Inputs
 

@@ -67,7 +67,7 @@ The eleven tab-separated values that make up each entry are: **1.** Gene name, *
 * `--portable_output` is a "*portable*", or minimal, xhtml output accessible only through a browser.
 * `--output_folder` is a folder containing all analysis results, and especially useful for large datasets.
 
-## Options - other
+### Options - other
 Temporary folder parameters (mutually exclusive)
 
 * `--tempdir <my dir>` A temporary folder will be created in `<my dir>`, and then deleted upon completion.  
@@ -80,6 +80,14 @@ Performance parameters
 Alignment plot parameters
 
 * `--min_intron_size` The minimum intron size when smoothing indels (default: 68)
+* `--min_aligned_bases` The minimum number of bases to consider an alignment as part of a multi-alignment solution (i.e. gapped or chimeric) (default: 50).
+* `--max_query_overlap` The maximum number of query bases to overlap when considering a gapped or chimeric alignment.
+* `max_target_overlap` The maximum number of target bases to overlap when considering a gapped or trans-chimeric alignment.
+* `max_query_gap` The maximum number of bases missing from the query when considering an alignment a gapped alignment (not used by default)
+* `max_target_gap` The maximum number of bases in a target sequence for an alignment to be considered as part of a gapped alignment (default: 500000)
+* `required_fractional_improvement` Require a multi-alignment solution (gapped or chimeric) to provide at least this fraction more of mapped bases to be considered a better solution than a single alignment (default: 0.2)
+
+
 
 
 

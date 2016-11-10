@@ -24,11 +24,11 @@ The full xhtml may seem ideal, but as data sizes grow, this file type may be dif
 
 # Manual
 
-1. [Requirements](https://github.com/jason-weirather/AlignQC/wiki/Home/#1-requirements)
-2. Generating reports
-3. Extracting data from reports
-4. Comparing reports
-5. Indexing alignment files
+1. [Requirements](#1-requirements)
+2. [Generating reports](#2-generating-reports)
+3. [Extracting data from reports]()
+4. [Comparing reports]()
+5. [Indexing alignment files]()
 
 ## 1. Requirements
 **Analyzing alignments/generating reports**

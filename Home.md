@@ -25,18 +25,26 @@ The full xhtml may seem ideal, but as data sizes grow, this file type may be dif
 
 ## Inputs
 
-**AlignQC requires a BAM format alignment file.**
+**BAM format alignment file (required)**
 
-The file does not need to be ordered.  AlignQC aim's to be fully supportive of features in the [SAM specification](https://samtools.github.io/hts-specs/SAMv1.pdf) from [Samtools](http://samtools.sourceforge.net/).  At present, AlignQC does not parse multiple alignment paths per alignment line (e.g. secondary alignments embedded at the end of the line will not be parsed).  Alignment lines are considered part of the same read if they have the same query name, and if a primary alignment is not specified for each query name in the flag, AlignQC will choose a best alignment from the alignment line that has the longest mapped length.
+AlignQC aim's to be fully supportive of features in the [SAM specification](https://samtools.github.io/hts-specs/SAMv1.pdf) from [Samtools](http://samtools.sourceforge.net/).  
 
-Including quality scores and query sequence in the BAM is not necessary for basic mappability statistics, and annotations, but a query sequence is required for error pattern analysis.
+* Unaligned reads should be included because they contribute to better understanding your overall mappability.
+* The query sequence is not required for basic mappability, but is required for error rate and error pattern analysis.
+* The BAM file does not need to be ordered.
+* Secondary alignments embedded in optional fields are not currently parsed (i.e. BWA-mem secondary alignments)
+* Run time and memory requirements for large BAM files (i.e. > 1M entries) are high, and are the highest priority for improving AlignQC.
 
-Run time is also directly related to the size of the BAM file.  If you are running a single PacBio SMRT cell, or ONT flow cell, run time is fine.  However, once you exceed 1M reads, the run time and memory requirements grow large.  Optimizing is the highest priority for AlignQC right now to keep AlignQC relevant as throughput on sequences will continue to grow.
+### inputs options
 
-### Input options
+**Reference genome FASTA file** 
 
-**A reference genome fasta file** 
-is necessary for error pattern analysis.  The BAM file will also need the query sequences to be included.
+This is necessary for error rate and error pattern analysis.  The BAM file will also need the query sequences to be included. If this analysis is not desired, the `--no_reference` option will omit this part of the analysis.
+
+**GenePred format transcriptome annotation file**
+
+This GenePred (gpd) format is described by [UCSC](https://genome.ucsc.edu/FAQ/FAQforamt#format9) as "*GenePred table format*" and more specifically defined as "*Gene Predictions and RefSeq Genes with Gene Names*".
+
 
 ## Outputs
 

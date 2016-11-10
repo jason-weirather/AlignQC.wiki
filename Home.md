@@ -26,9 +26,9 @@ The full xhtml may seem ideal, but as data sizes grow, this file type may be dif
 
 1. [Requirements](#1-requirements)
 2. [Generating reports](#2-generating-reports)
-3. [Extracting data from reports]()
-4. [Comparing reports]()
-5. [Indexing alignment files]()
+3. [Extracting data from reports](#3-extracting-data-from-reports)
+4. [Comparing reports](#4-comparing-reports)
+5. [Indexing alignment files](#5-indexing-alignment-files)
 
 ## 1. Requirements
 **Analyzing alignments/generating reports**
@@ -147,6 +147,9 @@ Results from different runs can be compared.  Right now the only output being ge
 
 ### with `alignqc compare`
 
+## 5. Indexing alignment files
+
+### with `alignqc index`
 
 
 

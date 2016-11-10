@@ -1,5 +1,3 @@
-# Manual
-
 1. [Requirements](#1-requirements)
 2. [Generating reports](#2-generating-reports)
 3. [Extracting data from reports](#3-extracting-data-from-reports)

@@ -4,7 +4,8 @@ The python libraries used in AlignQC are also free to use and develop tools unde
 
 ## What does AlignQC do?
 
-The purpose of AlignQC is to 
+The purpose of AlignQC is to:
+
 1. Give a bioinformatician as much information as possible about a long read transcriptome alignment.
 2. Make that information **EASY** to share with other collaborators who may not be as techincally savvy.  
 3. Give users a compressed all-in-one archive of the analysis with both CLI and browser access to all of the data generated in the analysis for future use.
@@ -27,7 +28,7 @@ The full xhtml may seem ideal, but as data sizes grow, this file type may be dif
 
 **BAM format alignment file (required)**
 
-AlignQC aim's to be fully supportive of features in the [SAM specification](https://samtools.github.io/hts-specs/SAMv1.pdf) from [Samtools](http://samtools.sourceforge.net/).  
+AlignQC has been thoroughly tested with [GMAP](http://research-pub.gene.com/gmap/) and the `-f samse` output format, and AlignQC aim's to be fully supportive of features in the [SAM specification](https://samtools.github.io/hts-specs/SAMv1.pdf) from [Samtools](http://samtools.sourceforge.net/).  
 
 * Unaligned reads should be included because they contribute to better understanding your overall mappability.
 * The query sequence is not required for basic mappability, but is required for error rate and error pattern analysis.

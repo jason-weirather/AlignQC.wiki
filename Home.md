@@ -29,9 +29,14 @@ The full xhtml may seem ideal, but as data sizes grow, this file type may be dif
 
 The file does not need to be ordered.  AlignQC aim's to be fully supportive of features in the [SAM specification](https://samtools.github.io/hts-specs/SAMv1.pdf) from [Samtools](http://samtools.sourceforge.net/).  At present, AlignQC does not parse multiple alignment paths per alignment line (e.g. secondary alignments embedded at the end of the line will not be parsed).  Alignment lines are considered part of the same read if they have the same query name, and if a primary alignment is not specified for each query name in the flag, AlignQC will choose a best alignment from the alignment line that has the longest mapped length.
 
+Including quality scores and query sequence in the BAM is not necessary for basic mappability statistics, and annotations, but a query sequence is required for error pattern analysis.
+
 Run time is also directly related to the size of the BAM file.  If you are running a single PacBio SMRT cell, or ONT flow cell, run time is fine.  However, once you exceed 1M reads, the run time and memory requirements grow large.  Optimizing is the highest priority for AlignQC right now to keep AlignQC relevant as throughput on sequences will continue to grow.
 
 ### Input options
+
+**A reference genome fasta file** 
+is necessary for error pattern analysis.  The BAM file will also need the query sequences to be included.
 
 ## Outputs
 

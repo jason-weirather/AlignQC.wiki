@@ -24,7 +24,7 @@ The full xhtml may seem ideal, but as data sizes grow, this file type may be dif
 
 # Manual
 
-1. [Requirements](https://github.com/jason-weirather/AlignQC/wiki/Home/_edit#1-requirements)
+1. [Requirements](https://github.com/jason-weirather/AlignQC/wiki/Home/#1-requirements)
 2. Generating reports
 3. Extracting data from reports
 4. Comparing reports

@@ -31,6 +31,8 @@ The file does not need to be ordered.  AlignQC aim's to be fully supportive of f
 
 Run time is also directly related to the size of the BAM file.  If you are running a single PacBio SMRT cell, or ONT flow cell, run time is fine.  However, once you exceed 1M reads, the run time and memory requirements grow large.  Optimizing is the highest priority for AlignQC right now to keep AlignQC relevant as throughput on sequences will continue to grow.
 
+### Input options
+
 ## Outputs
 
 ## 

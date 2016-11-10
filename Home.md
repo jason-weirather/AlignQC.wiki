@@ -10,7 +10,7 @@ The python libraries used in AlignQC are also free to use and develop tools unde
 
 The purpose of AlignQC is to:
 
-1. Give a bioinformatician as much information as possible about a long read transcriptome alignment.
+1. Give the user as much information as possible about a long read transcriptome alignment.
 2. Make the reports **EASY** to share with collaborators who may have less computational resources.  
 3. Give users a compressed all-in-one archive of the analysis with both Command Line Interface and browser access to all of the data generated in the analysis for future use.
 

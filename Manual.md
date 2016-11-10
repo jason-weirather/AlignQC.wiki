@@ -138,7 +138,9 @@ There is one line per reported alignment in the index, and these are the fields:
 2. Target range - Genomic range covered by query
 3. bgzf file bock start - Byte start of block
 4. bgzf inner block start - Byte start of entry within block
-5. Aligned base count - The number of mapped bases (indels have been removed)
+5. Aligned base count - The number of mapped bases (indels removed)
 6. flag - The SAM line flag modified so that only one primary alignment is listed for each Query name
 
 ## 6. Outputs
+
+In this final section we will focus on how to use the outputs for AlignQC.

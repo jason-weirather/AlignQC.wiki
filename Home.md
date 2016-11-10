@@ -25,7 +25,7 @@ The full xhtml may seem ideal, but as data sizes grow, this file type may be dif
 # Manual
 
 ## Requirements
-**Analyzing alignments/Generating reports**
+**Analyzing alignments/generating reports**
 
 1. Linux
 2. python 2.7

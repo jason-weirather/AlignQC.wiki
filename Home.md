@@ -8,7 +8,7 @@ The purpose of AlignQC is to:
 
 1. Give a bioinformatician as much information as possible about a long read transcriptome alignment.
 2. Make the reports **EASY** to share with collaborators who may have less computational resources.  
-3. Give users a compressed all-in-one archive of the analysis with both CLI and browser access to all of the data generated in the analysis for future use.
+3. Give users a compressed all-in-one archive of the analysis with both Command Line Interface and browser access to all of the data generated in the analysis for future use.
 
 The way we do this was inspired by the ever-useful [FastQC](www.bioinformatics.babraham.ac.uk/projects/fastqc) software: Providing users with an html output that has all the images and data URI encoded into the document.
 
@@ -33,7 +33,7 @@ The full xhtml may seem ideal, but as data sizes grow, this file type may be dif
 
 **Viewing/accessing analysis reports**
 
-1. Firefox/Chrome/IE browser on any OS *or* Linux command line interface with python 2.7.
+1. Firefox/Chrome/IE browser on any OS *or* Linux Command Line Interface with python 2.7.
 
 ## Inputs
 

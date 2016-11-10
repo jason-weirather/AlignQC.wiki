@@ -61,11 +61,27 @@ This GenePred (gpd) format is [described by UCSC](https://genome.ucsc.edu/FAQ/FA
 
 The eleven tab-separated values that make up each entry are: **1.** Gene name, **2.** Transcript name, **3.** Chromosome name, **4.** Strand (+/-), **5.** Transcription start position (0-index), **6.** Transcription end position (1-index), **7.** CDS start position (0-index), **8.** CDS end position (1-index), **9.** Exon count, **10.** Exon starts (comma-separated, 0-index), **11.** Exon ends (comma-separated, 1-index)
 
-### Options - outputs
+### Options - outputs (at least one is required)
 
 * `-o` or `--output` is a "*full*" xhtml output of compressed results accessible through a browser or CLI.
 * `--portable_output` is a "*portable*", or minimal, xhtml output accessible only through a browser.
 * `--output_folder` is a folder containing all analysis results, and especially useful for large datasets.
+
+## Options - other
+Temporary folder parameters (mutually exclusive)
+
+* `--tempdir <my dir>` A temporary folder will be created in `<my dir>`, and then deleted upon completion.  
+* `--specific_tempdir <my dir>` The directory `<my dir>` will be created and used, and it will NOT be deleted upon completion.  Default is `--tempdir /tmp`.
+
+Performance parameters
+
+* `--threads` The number of threads to run, default is the `multiprocessing.cpu_count()`.
+
+Alignment plot parameters
+
+* `--min_intron_size` The minimum intron size when smoothing indels (default: 68)
+
+
 
 ## Outputs
 

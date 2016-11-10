@@ -37,13 +37,13 @@ AlignQC aim's to be fully supportive of features in the [SAM specification](http
 
 ### inputs options
 
-**Reference genome FASTA file** 
+**Reference genome FASTA file (optional, recommended)** 
 
-This is necessary for error rate and error pattern analysis.  The BAM file will also need the query sequences to be included. If this analysis is not desired, the `--no_reference` option will omit this part of the analysis.
+Specify this with the `-r <my fasta>` or `--reference <my fasta>` tag.  This is necessary for error rate and error pattern analysis.  The BAM file will also need the query sequences to be included. If this analysis is not desired, the `--no_reference` option will omit this part of the analysis.
 
-**GenePred format transcriptome annotation file**
+**GenePred format transcriptome annotation file (optional, recommend)**
 
-This is necessary for annotation based analysese.  This includes identifying reference annotations, determining coverage of the reference transcriptome, full/partial-length match detection, bias analysis, and rarefraction curves.  If these analysis are not desired, the `--no_annotation` option will omit this part of the analysis.
+Specify this with the `-a <my genepred>` or `--annotation <my genepred>` tag.  This is necessary for annotation based analyses.  This includes identifying reference annotations, determining coverage of the reference transcriptome, full/partial-length match detection, bias analysis, and rarefraction curves.  If these analysis are not desired, the `--no_annotation` option will omit this part of the analysis.
 
 This GenePred (gpd) format is described by [UCSC](https://genome.ucsc.edu/FAQ/FAQforamt#format9) as "*GenePred table format*" and more specifically defined as "*Gene Predictions and RefSeq Genes with Gene Names*".
 

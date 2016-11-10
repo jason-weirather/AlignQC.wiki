@@ -47,7 +47,7 @@ AlignQC has been thoroughly tested with [GMAP](http://research-pub.gene.com/gmap
 * Secondary alignments embedded in optional fields are not currently parsed (i.e. BWA-mem secondary alignments)
 * Run time and memory requirements for large BAM files (i.e. > 1M entries) are high, and are the highest priority for improving AlignQC.
 
-### inputs options
+### Options - input
 
 **Reference genome FASTA file (optional, recommended)** 
 

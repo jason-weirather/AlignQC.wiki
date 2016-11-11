@@ -18,8 +18,6 @@ The header provides the
 * Reference genome path (if provided)
 * Reference annotation path (if provided)
 
-***
-
 ## Alignment analysis / mappability (only requires the alignment)
 
 ![mappability_1](http://i.imgur.com/tO5vgi5.png)
@@ -49,7 +47,4 @@ AlignQC can parse PacBio read names and provide some additional stats.  Here you
 The **PacBio SMRT Cells** plot shows the distribution of the number of sequenced molecules (not reads) and the number aligned.
 
 The **PacBio Stats** table describes the number of SMRT Cells, molecules sequenced and aligned, and some descriptive statistics on the productivity of the SMRT Cells.
-
-
-***
 

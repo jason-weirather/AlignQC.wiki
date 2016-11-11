@@ -55,7 +55,7 @@ The **PacBio SMRT Cells** plot shows the distribution of the number of sequenced
 
 The **PacBio Stats** table describes the number of SMRT Cells, molecules sequenced and aligned, and some descriptive statistics on the productivity of the SMRT Cells.
 
-## Annotation analysis
+## Annotation analysis (reference annotation required)
 
 ![annotation_1](http://i.imgur.com/LepqmYN.png)
 

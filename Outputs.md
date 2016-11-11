@@ -6,7 +6,7 @@ In this final section we will focus on how to use the outputs for AlignQC.
 2. [Alignment stats/mappability](#2-alignment-analysis--mappability)
 3. [Annotation analysis](#3-annotation-analysis)
 4. [Coverage analysis](#4-coverage-analysis)
-5. [Rarefraction analysis](#r5-arefraction-analysis)
+5. [Rarefraction analysis](#5-arefraction-analysis)
 6. [Error rate/pattern analysis](#6-error-ratepattern-analysis)
 7. [Footer - analysis files](#7-footer---analysis-files-available)
 

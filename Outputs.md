@@ -29,6 +29,15 @@ The header provides the
 
 *Image: reads/base stats table, mappability plots*
 
+![mappability_2](http://i.imgur.com/qp9wg0H.png)
+
+*Image: number of reads vs number of exons. The exon counts are taken from the reads after removing indels.  Note the y-axis is a log2 scale.*
+
+![mappability_3](http://i.imgur.com/Jnww1aB.png)
+
+*Image: Platform specific information.*
+
+
 The **Read Stats** table provides the statistics on how many reads could be aligned, and how many of those reads that aligned fell into the special classes of gapped or chimeric alignments.
 
 * Single-align reads - These reads were best aligned from a single-line alignment of the query from the BAM file.
@@ -40,19 +49,20 @@ The **Base Stats** table is similar to the read stats table, but the numbers lis
 
 The **Plots** show (top) the number of total reads in the leftmost column.  The unaligned reads are in white.  The middle plot shows the size distribution of reads from 0-4kb, and the rightmost is the number of reads greater than 4kb.  Chimeric and gapped read proportions are shown as colored segments.  The (bottom) plot shows the distribution of the fraction of the read that could be aligned.  You can see for the 2-2.5kb in the image that nearly all the reads in this size fraction could be almost fully aligned.  Since this is within the size selected region, this should be expected.
 
-![mappability_2](http://i.imgur.com/qp9wg0H.png)
-
-*Image: number of reads vs number of exons*
-
-The exon counts are taken from the reads after removing indels.  Note the y-axis is a log2 scale.
-
-![mappability_3](http://i.imgur.com/Jnww1aB.png)
-
-*Image: Platform specific information.*
-
 AlignQC can parse PacBio read names and provide some additional stats.  Here you can see the number of CCS and subreads included in the dataset in the **Long read name information** table.
 
 The **PacBio SMRT Cells** plot shows the distribution of the number of sequenced molecules (not reads) and the number aligned.
 
 The **PacBio Stats** table describes the number of SMRT Cells, molecules sequenced and aligned, and some descriptive statistics on the productivity of the SMRT Cells.
+
+## Annotation analysis
+
+![annotation_1](http://i.imgur.com/LepqmYN.png)
+
+*Image: Genomic features, and read annotation features by read length*
+
+![annotation_2](http://i.imgur.com/bwoPUaN.png)
+
+*Image: Tables regarding annotations and plot of annotation features by detected transcript length*
+
 

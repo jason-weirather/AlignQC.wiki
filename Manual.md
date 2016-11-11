@@ -142,3 +142,5 @@ There is one line per reported alignment in the index, and these are the fields:
 6. flag - The SAM line flag modified so that only one primary alignment is listed for each Query name
 
 ## 6. Outputs
+
+There are a lot of outputs, so [please see the Outputs page](https://github.com/jason-weirather/AlignQC/wiki/Outputs) for more details.

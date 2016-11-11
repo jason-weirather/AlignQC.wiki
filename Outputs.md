@@ -1,4 +1,4 @@
-In this final section we will focus on how to use the outputs for AlignQC.
+In this final section we will focus on how to use the outputs of AlignQC.
 
 # `alignqc analyze` xhtml outputs
 

@@ -65,4 +65,37 @@ The **PacBio Stats** table describes the number of SMRT Cells, molecules sequenc
 
 *Image: Tables regarding annotations and plot of annotation features by detected transcript length*
 
+## Coverage analysis
+
+**Reference annotation is required for Coverage Statistics table, Annotation features coverage, and Bias in alignment plot.**
+
+![coverage_1](http://i.imgur.com/8A0iBPt.png)
+
+*Image: coverage of reference/depth of coverage, and coverage distribution per chromosome*
+
+![coverage_2](http://i.imgur.com/qJiu6w7.png)
+
+*Image: coverage of genomic features and bias in 5' to 3' coverage.*
+
+## Rarefraction analysis
+
+![rarefraction_1](http://i.imgur.com/VxJERHo.png)
+
+*Image: Rarefraction curve shows number of genes and transcripts detected at full- or partial- length as the number of reads considered increases.*
+
+## Error rate/pattern analysis
+
+![error_1](http://i.imgur.com/GpbTaol.png)
+
+*Image: Error pattern analysis in the context of leading and trailing reference bases.*
+
+![error_2](http://i.imgur.com/7i8v0FJ.png)
+
+*Image: Error rate analysis based on analysis of the alignment.*
+
+## Footer - Analysis files available
+
+![footer_1](http://i.imgur.com/0Sdrft6.png)
+
+*Image: A list of the additional analysis files available from the full xhtml.*
 

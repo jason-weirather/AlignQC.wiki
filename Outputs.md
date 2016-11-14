@@ -118,7 +118,11 @@ The **Bias in alignment to reference transcripts** plot displays the number of r
 
 ### Rarefraction analysis explained
 
-The **Gene detection rarefraction** plot shows the number of genes detected (Y-axis) as more reads are added to the analysis (X-axis).  For reads less than the total number of reads in the sample, the reads are randomly down-sampled and the number of genes is calculated from these reads.  The dots represent the distribution of multiple downsamplings at that particular read count.  The dotted line represents the maximum number of genes detected.  The Red line represents the number of genes that are detected with any match (full-length or partial) and the blue line represents full-length matched genes only.  Ideally both lines would converge to the number of 
+The **Gene detection rarefraction** plot shows the number of genes detected (Y-axis) as more reads are added to the analysis (X-axis).  For reads less than the total number of reads in the sample, the reads are randomly down-sampled and the number of genes is calculated from these reads.  The dots represent the distribution of multiple downsamplings at that particular read count.  The dotted line represents the maximum number of genes detected.  The Red line represents the number of genes that are detected with any match (full-length or partial) and the blue line represents full-length matched genes only.  The dotted lines represent the total number of genes detected at any or full-length matches.  The more the line flattens or the less genes are detected per higher amount of reads added, the closer the experiment is to achieving complete/sensitive detection.  
+
+The **Transcript detection rarefraction** is the same as the gene plot but shown per transcript.  
+
+The **Rarefraction stats** table lists the actual counts associated with match critera for genes and transcripts.
 
 ## 6. Error rate/pattern analysis
 
@@ -129,6 +133,26 @@ The **Gene detection rarefraction** plot shows the number of genes detected (Y-a
 ![error_2](http://i.imgur.com/7i8v0FJ.png)
 
 *Image: Error rate analysis based on analysis of the alignment.*
+
+### Error pattern explained
+
+The **Error rates, given a target sequence** plot is probably the most complicated plot in AlignQC.  If you understand what it displays it should provide you a quick means to assess context-specific error patterns.  
+
+The top row labeled (insertion) shows the rate of insertions detected.  The large base above this row represents which base was inserted, and the small base on the X-axis (before) of each 4x4 square represents the preceeding base, and the small top base (after) is the following base after an insertion.  Please note that true insertion rates will be the **least accurate** measurement in this context specific error plot because multiple base insertions cannot be evaluated since the context is always with respect to the reference, and when multiple bases are inserted the reference is no longer the preceeding or following base.  
+
+The second row labeled (deletion) shows the rate of deletions for each deleted base (top large letter), given a (before) and (after) context on the grid.  
+
+The bottom grid labeled (mismatch) shows the rate of mismatches of the reference base (large base on the X-axis) being an error in the read manifested as the query base (large base on the top).  For each of these 12 error types, the rate these errors occur in given contexts (before and after on 4x4 grid) is shown.
+
+Each of the error types insertions, deletions, and mismatches is plotted according to its own scale and to make this clear they have each been color-coded differently.  The scale of these plots shown to the right is critical for interpreting these plots.  An extremely low error rate will most likely be much less meaningful, and since by default only 1000 samplings per context are preformed you may want to increase this value if your error rate is extremely low and you are interested in evaluating context-specific errors.  
+
+In the error plot shown, you can see "cross-shaped" error patterns throughout the data.  These are typical of PacBio data because the errors that do occur tend to be homopolymer-type errors, and thus are more likely to be an insertion or deletion next to another base of the same kind, and the aligner may misinterpret this type of error as a mismatch (hence the pattern also being observed in mismatches).  
+
+The **Alignment-based error rates** plot provides a more general view of the error patterns free of context, and also does not suffer from the same under-reporting of insertions that the context-specific plot does.  
+
+The **Alignment stats** table provides the number of best alignments that were sample in order to produce the context-specific plot, as well as the number of bases analyzed in alignments to produce the alignment-based plot.
+
+This table also provides a detailed error-type report based on the alignment errors.  These include general error rate, as well as mismatch/deletion/insertion statistics, and homopolymer error rates.
 
 ## 7. Footer - Analysis files available
 

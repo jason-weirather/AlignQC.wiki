@@ -43,6 +43,7 @@ The header provides the
 
 *Image: Platform specific information.*
 
+### Alignment / mappability explained
 
 The **Read Stats** table provides the statistics on how many reads could be aligned, and how many of those reads that aligned fell into the special classes of gapped or chimeric alignments.
 
@@ -82,6 +83,18 @@ The **PacBio Stats** table describes the number of SMRT Cells, molecules sequenc
 ![coverage_2](http://i.imgur.com/qJiu6w7.png)
 
 *Image: coverage of genomic features and bias in 5' to 3' coverage.*
+
+### Annotation analysis explained
+
+The **Distribution of reads among genomic features** plot shows how various lengths of reads tend to map to exonic (gray), intronic (yellow) or intergenic regions (blue).  As expected, in the example most reads map to exonic regions, however notice that long reads have equal proportions mapping to intergenic and intronic regions.  These may account for some lncRNAs or unprocessed RNAs.  Membership in exonic, intronic, or intergenic is determiend by which of the three groups the majority of the mapped bases of a read belongs to.  Below the distribution of reads int the different categories at different exon counts is shown.  Please note that Y axis of this plot is log2 scaled.
+
+The **Distribution of annotated reads** shows the size distribution of reads broken down by unannotated (peach), full-length annotated (green), and partial annotated (gray) at different size distributions.  In the example provided where 2-3kb transcripts have been size selected we see the 2-2.5kb range has a substantial number of full-length annotated transcripts.  Full-length annotation is determined by **multi-exon** transcripts where first and last exons have any overlap with the read, and the internal exons have 80% mutual overlap.  The transcriptome reads are annotated with is the `-a <annotation gpd>` specified at the beginning of the run.  Partial annotation is made up of best single exon match-ups along with best matches to the multi-exon transcripts with the greatest number of shared consecutive exons with the best base overlap.  Below the distribution of annotation detection is shown on a per-exon count basis, and note the Y axis here is log2 scaled.
+
+The **Distribution of identified reference transcripts** plot shows the same information as **Distribution of annotated reads** except instead of plotting read lengths, it plots the detected reference transcript lengths.  Not that since only the reference lengths are plotted, unannotated reads do not contribute to this plot.
+
+The **Annotation counts** table provides basic statistics on Gene and Transcript counts with full-length or any (partial or full-length) detection, including the percent of the provided reference transcriptome that was detected.
+
+The **Top genes** table specifies the highest expressors based on full or partial length detection.  Similarly the **Top transcripts** table shows the highest expressed transcripts.
 
 ## 5. Rarefraction analysis
 

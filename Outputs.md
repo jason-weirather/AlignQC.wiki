@@ -160,3 +160,14 @@ This table also provides a detailed error-type report based on the alignment err
 
 *Image: A list of the additional analysis files available from the full xhtml.*
 
+### Footer analysis files explained
+
+The files linked in the footer are embedded in the full xhtml output `-o <my xhtml output>`, and are also in the folders of the `--output_folder <my out folder>` version of the outputs.  They should just be able to be clicked on in the browser to download, but are also available for download through CLI with the `alignqc dump` command.
+
+The **Browser-read Bed data** files are in a gzipped bed12 format that are suitable for display in the UCSC genome browser.  You should be able to immediately upload them for viewing.
+
+The **Raw data** files contain various raw data files used in the analysis some notably useful files are:
+
+* Coverage bed `depth.sorted.bed.gz` - this contains the bed depth file <chr> <start 0-index> <end 1-index> <depth>.
+* Read annotations `annotbest.txt.gz` - this contains the annotation of each read according to the annotation genepred
+

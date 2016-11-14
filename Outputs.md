@@ -96,6 +96,20 @@ The **Top genes** table specifies the highest expressors based on full or partia
 
 *Image: coverage of genomic features and bias in 5' to 3' coverage.*
 
+### Coverage analysis explained
+
+The **Coverage of reference sequences** plots show on (top) the fraction of each chromosome that has been covered by any amount of reads.  The plot is shown in log scale (red) and linear scale (gray) because RNAseq data will most likely require a log scale to be visible, while mitochondiral chromosome RNAseq or DNA sequencing will probably benefit more from the linear scale.  The (middle) panel shows the distribution of the depth of coverage across the aligned portion of each chromosome.  As expected with RNAseq most bases should tend to be expressed at low levels.  Note the Y axis is log2 scaled.  The bottom plot shows the depth of coverage across the aligned fraction of the genome ordered by depth from lowest to highest.  As with RNAseq most bases are expressed at low levels with a small portion very highly expressed.
+
+The **Coverage distribution** plot shows the most expressed portions of the genome colored by chromosome.  The coloring indicates according to the legend that a region belongs to the highest expressed X bases.  In the example provided the bright red means the bases belong to the most expressed 100,000 bases, all the way down to black which indicates the lowest expresssed bases.  Since higher expressed colors are plotted on top of lower expressed colors the higher expressed regions will be more visible than lower expressed nearby regions.
+
+The **Coverage of reference sequences** plots and the **Coverage distribution** plots only require the alignment, and do not need an annotation or reference genome.
+
+The **Coverage statistics** table describe genomic features acquired from the `-a <annotation gpd>` file where exons, introns and intergenic regions were inferred.  This table tells the size of the feature, the amount of coverage in terms of bp and %.  
+
+The **Annotated features coverage** plot shows the depth distribution of the bases normalized to covered feacher size for whole genome, exons, introns and intergenic.  Note that both X and Y axes are log scaled.
+
+The **Bias in alignment to reference transcripts** plot displays the number of reference transcripts contributed to the plot, and the total reads aligning to these transcripts that are contributing.  Each reference transcript will provide a calculation of coverage across its 5' to 3' end in 1% length bins.  These bins will then be combined for all reference transcripts into the box plot displayed.
+
 ## 5. Rarefraction analysis
 
 ![rarefraction_1](http://i.imgur.com/VxJERHo.png)

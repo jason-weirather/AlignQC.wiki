@@ -72,18 +72,6 @@ The **PacBio Stats** table describes the number of SMRT Cells, molecules sequenc
 
 *Image: Tables regarding annotations and plot of annotation features by detected transcript length*
 
-## 4. Coverage analysis
-
-**Reference annotation is required for Coverage Statistics table, Annotation features coverage, and Bias in alignment plot.**
-
-![coverage_1](http://i.imgur.com/8A0iBPt.png)
-
-*Image: coverage of reference/depth of coverage, and coverage distribution per chromosome*
-
-![coverage_2](http://i.imgur.com/qJiu6w7.png)
-
-*Image: coverage of genomic features and bias in 5' to 3' coverage.*
-
 ### Annotation analysis explained
 
 The **Distribution of reads among genomic features** plot shows how various lengths of reads tend to map to exonic (gray), intronic (yellow) or intergenic regions (blue).  As expected, in the example most reads map to exonic regions, however notice that long reads have equal proportions mapping to intergenic and intronic regions.  These may account for some lncRNAs or unprocessed RNAs.  Membership in exonic, intronic, or intergenic is determiend by which of the three groups the majority of the mapped bases of a read belongs to.  Below the distribution of reads int the different categories at different exon counts is shown.  Please note that Y axis of this plot is log2 scaled.
@@ -95,6 +83,18 @@ The **Distribution of identified reference transcripts** plot shows the same inf
 The **Annotation counts** table provides basic statistics on Gene and Transcript counts with full-length or any (partial or full-length) detection, including the percent of the provided reference transcriptome that was detected.
 
 The **Top genes** table specifies the highest expressors based on full or partial length detection.  Similarly the **Top transcripts** table shows the highest expressed transcripts.
+
+## 4. Coverage analysis
+
+**Reference annotation is required for Coverage Statistics table, Annotation features coverage, and Bias in alignment plot.**
+
+![coverage_1](http://i.imgur.com/8A0iBPt.png)
+
+*Image: coverage of reference/depth of coverage, and coverage distribution per chromosome*
+
+![coverage_2](http://i.imgur.com/qJiu6w7.png)
+
+*Image: coverage of genomic features and bias in 5' to 3' coverage.*
 
 ## 5. Rarefraction analysis
 

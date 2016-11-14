@@ -6,7 +6,7 @@ In this final section we will focus on how to use the outputs of AlignQC.
 2. [Alignment stats/mappability](#2-alignment-analysis--mappability)
 3. [Annotation analysis](#3-annotation-analysis)
 4. [Coverage analysis](#4-coverage-analysis)
-5. [Rarefraction analysis](#5-arefraction-analysis)
+5. [Rarefraction analysis](#5-rarefraction-analysis)
 6. [Error rate/pattern analysis](#6-error-ratepattern-analysis)
 7. [Footer - analysis files](#7-footer---analysis-files-available)
 
@@ -115,6 +115,10 @@ The **Bias in alignment to reference transcripts** plot displays the number of r
 ![rarefraction_1](http://i.imgur.com/VxJERHo.png)
 
 *Image: Rarefraction curve shows number of genes and transcripts detected at full- or partial- length as the number of reads considered increases.*
+
+### Rarefraction analysis explained
+
+The **Gene detection rarefraction** plot shows the number of genes detected (Y-axis) as more reads are added to the analysis (X-axis).  For reads less than the total number of reads in the sample, the reads are randomly down-sampled and the number of genes is calculated from these reads.  The dots represent the distribution of multiple downsamplings at that particular read count.  The dotted line represents the maximum number of genes detected.  The Red line represents the number of genes that are detected with any match (full-length or partial) and the blue line represents full-length matched genes only.  Ideally both lines would converge to the number of 
 
 ## 6. Error rate/pattern analysis
 

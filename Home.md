@@ -11,8 +11,6 @@ AlignQC is a pure-python solution designed to analyze BAM format alignment data 
 
 ###Warning if you want to use this for Illumina/short read data
 
-**AlignQC was purpose-built for long read alignment analysis.  It is compatible with short reads and may but it is not necessarily efficient or as informative.**  Additionally the treatment of paired end reads has not been given great consideration.  If you desire to use the error pattern analysis for very low error rate data such as Illumina short reads you should set a higher `--context_error_stopping_point` and `--alignment_error_max_length` in the `alignqc analysis` command, and be advised that this will increase the memory required.
-
 The python libraries used in AlignQC are also free to use and develop tools under the Apache 2.0 license and are available from [Au-public](https://github.com/jason-weirather/Au-public/tree/master/iron/pythonlib/Bio).
 
 ## What does AlignQC do?

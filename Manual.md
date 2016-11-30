@@ -4,7 +4,10 @@
 4. [Comparing reports](#4-comparing-reports)
 5. [Indexing alignment files](#5-indexing-alignment-files)
 6. [Outputs](#6-outputs)
-7. [Analyzing short reads](#7-analyzing-short-reads)
+7. [Analyzing short-read alignments](#7-analyzing-short-read-alignments)
+8. [Analyzing transcriptome alignments](#8-analyzing-transcriptome-alignments)
+9. [Analyzing genomic DNA alignments](#9-analyzing-genomic-dna-alignments)
+10. [Running with limited resources](#10-running-with-limited-resources)
 
 ## 1. Requirements
 **Analyzing alignments/generating reports**
@@ -146,7 +149,7 @@ There is one line per reported alignment in the index, and these are the fields:
 
 There are a lot of outputs, so [please see the Outputs page](Outputs) for more details.
 
-## 7. Analyzing short reads
+## 7. Analyzing short-read alignments
 
 **Warning: AlignQC was purpose-built for long read alignment analysis.  It is compatible with short reads, such as Illumina, but it is not necessarily efficient or as informative.**  Additionally the treatment of paired end reads has not been given great consideration.  
 
@@ -166,6 +169,6 @@ Although AlignQC was purpose-built for transcriptome analysis, it can also be he
 
 This command will generate mappability reports and error pattern analysis, without the lengthy annotation analysis steps.
 
-## 10. Running on systems with limited resources
+## 10. Running with limited resources
 
 AlignQC's most basic analysis of a the bam file for mappability can run efficiently with few resources.  Please note that by default, alignqc will take as many cores as the system makes available via the cpu_count() command in python.  If you want to limit the `alignqc analysis` resource usage, you can restrict it to 1 core with the `--thread 1` option.  This is especially important if you are using the `-a/--annotation` analysis, because it is more resource intensive.  Also note that the memory requirements of the error pattern analysis are proportional to `--context_error_stopping_point` and `--alignment_error_max_length`, which resolve error patterns at lower error rates when increased.

@@ -134,6 +134,10 @@ The **Rarefraction stats** table lists the actual counts associated with match c
 
 *Image: Error rate analysis based on analysis of the alignment.*
 
+![error_3](http://i.imgur.com/p50Giab.png)
+
+*Image: Distribution of observed exon boundaries from known exon boundaries.  
+
 ### Error pattern explained
 
 The **Error rates, given a target sequence** plot is probably the most complicated plot in AlignQC.  If you understand what it displays it should provide you a quick means to assess context-specific error patterns.  
@@ -153,6 +157,10 @@ The **Alignment-based error rates** plot provides a more general view of the err
 The **Alignment stats** table provides the number of best alignments that were sample in order to produce the context-specific plot, as well as the number of bases analyzed in alignments to produce the alignment-based plot.
 
 This table also provides a detailed error-type report based on the alignment errors.  These include general error rate, as well as mismatch/deletion/insertion statistics, and homopolymer error rates.
+
+### Exon boundary difference distribution explained
+
+This figure uses known exon junction sites from the annotation (if provided), and compares them to the observed exon boundaries found in the alignment.  For each exon boundary (or junction) observed, if it is within a threashold of a nearest reference, the distance between them is stored as positive, if it makes the reference exon longer, and negative if it makes the reference exon shorter.  The panel on the right of the figure shows the number of perfect matches versus the number of imperfect matches.  The imperfect matches are color-coded according to truncated or elongated exons.  The left panel shows the distribution of distances for the imperfect matches.  In the example provided, you can see that for a dataset where deletions are more common, exon truncations are more common.
 
 ## 7. Footer - Analysis files available
 

@@ -148,3 +148,6 @@ There are a lot of outputs, so [please see the Outputs page](https://github.com/
 
 ## 7. Analyzing short reads
 
+**Warning: AlignQC was purpose-built for long read alignment analysis.  It is compatible with short reads, such as Illumina, but it is not necessarily efficient or as informative.**  Additionally the treatment of paired end reads has not been given great consideration.  
+
+If you desire to use the error pattern analysis for very low error rate data such as Illumina short reads you should set a higher `--context_error_stopping_point` and `--alignment_error_max_length` in the `alignqc analysis` command, and be advised that this will increase the memory required.  If error pattern is the only analysis you are trying to run, randomly downsampling the total file will greatly sleep up the run time.

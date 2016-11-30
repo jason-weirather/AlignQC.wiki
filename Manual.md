@@ -144,7 +144,7 @@ There is one line per reported alignment in the index, and these are the fields:
 
 ## 6. Outputs
 
-There are a lot of outputs, so [please see the Outputs page](https://github.com/jason-weirather/AlignQC/wiki/Outputs) for more details.
+There are a lot of outputs, so [please see the Outputs page](Outputs) for more details.
 
 ## 7. Analyzing short reads
 

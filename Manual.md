@@ -4,6 +4,7 @@
 4. [Comparing reports](#4-comparing-reports)
 5. [Indexing alignment files](#5-indexing-alignment-files)
 6. [Outputs](#6-outputs)
+7. [Analyzing short reads](#7-analyzing-short-reads)
 
 ## 1. Requirements
 **Analyzing alignments/generating reports**
@@ -144,3 +145,6 @@ There is one line per reported alignment in the index, and these are the fields:
 ## 6. Outputs
 
 There are a lot of outputs, so [please see the Outputs page](https://github.com/jason-weirather/AlignQC/wiki/Outputs) for more details.
+
+## 7. Analyzing short reads
+

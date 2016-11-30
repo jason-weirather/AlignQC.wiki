@@ -136,7 +136,7 @@ The **Rarefraction stats** table lists the actual counts associated with match c
 
 ![error_3](http://i.imgur.com/p50Giab.png)
 
-*Image: Distribution of observed exon boundaries from known exon boundaries.  
+*Image: Distribution of observed exon boundaries from known exon boundaries.*
 
 ### Error pattern explained
 

@@ -152,13 +152,13 @@ There are a lot of outputs, so [please see the Outputs page](Outputs) for more d
 
 If you desire to use the error pattern analysis for very low error rate data such as Illumina short reads you should set a higher `--context_error_stopping_point` and `--alignment_error_max_length` in the `alignqc analysis` command, and be advised that this will increase the memory required.  If error pattern is the only analysis you are trying to run, randomly downsampling the total file will greatly sleep up the run time.
 
-## 8. Analyzing a transcriptome
+## 8. Analyzing transcriptome alignments
 
 Long read transcript alignment analysis was the main purpose of building AlignQC.  The annotation analysis is the slowest step but can provide some informative data on how well long reads are spanning the full-length of known transcripts.  The error pattern analysis can help you assess the quality of your reads.  And the mappability can help assess the overall quality of the alignments, and efficacy of upstream size selection steps.
 
 `alignqc analyze myalignment.bam -r mygenome.fa -a mygenepred.gpd -o report.xhtml --portable_output report.portable.xhtml`
 
-## 9. Analyzing genomic DNA sequencing alignments
+## 9. Analyzing genomic DNA alignments
 
 Although AlignQC was purpose-built for transcriptome analysis, it can also be helpful for genomic DNA sequencing alignments.  In this case, the `--annotation` option, providing a transcriptome genePred will probably cause some lengthy and unnecessary analyses to take place, so you could omit these with the `--no_annotation` tag.
 

@@ -160,8 +160,12 @@ Long read transcript alignment analysis was the main purpose of building AlignQC
 
 ## 9. Analyzing genomic DNA alignments
 
-Although AlignQC was purpose-built for transcriptome analysis, it can also be helpful for genomic DNA sequencing alignments.  In this case, the `--annotation` option, providing a transcriptome genePred will probably cause some lengthy and unnecessary analyses to take place, so you could omit these with the `--no_annotation` tag.
+Although AlignQC was purpose-built for transcriptome analysis, it can also be helpful for genomic DNA sequencing alignments.  In this case, the `-a/--annotation` option, providing a transcriptome genePred will probably cause some lengthy and unnecessary analyses to take place, so you could omit these with the `--no_annotation` tag.
 
 `alignqc analyze myalignment.bam -r mygenome.fa --no_alignment -o report.xhtml --poratable_output report.portable.xhtml`
 
 This command will generate mappability reports and error pattern analysis, without the lengthy annotation analysis steps.
+
+## 10. Running on systems with limited resources
+
+AlignQC's most basic analysis of a the bam file for mappability can run efficiently with few resources.  Please note that by default, alignqc will take as many cores as the system makes available via the cpu_count() command in python.  If you want to limit the `alignqc analysis` resource usage, you can restrict it to 1 core with the `--thread 1` option.  This is especially important if you are using the `-a/--annotation` analysis, because it is more resource intensive.  Also note that the memory requirements of the error pattern analysis are proportional to `--context_error_stopping_point` and `--alignment_error_max_length`, which resolve error patterns at lower error rates when increased.

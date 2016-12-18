@@ -12,7 +12,7 @@
 ## 1. Requirements
 **Analyzing alignments/generating reports**
 
-1. Linux
+1. Linux (with coreutils 8.6 or better)
 2. python 2.7
 3. R
 

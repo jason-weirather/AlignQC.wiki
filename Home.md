@@ -1,6 +1,6 @@
 # Welcome to AlignQC
 
-##### How to cite: 
+#### How to cite: 
 
 **Weirather JL, de Cesare M, Wang Y et al. Comprehensive comparison of Pacific Biosciences and Oxford Nanopore Technologies and their applications to transcriptome analysis [version 1; referees: awaiting peer review].** *F1000Research 2017, 6:100*
 ([http://dx.doi.org/10.12688/f1000research.10571.1](http://dx.doi.org/10.12688/f1000research.10571.1))
